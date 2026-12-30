@@ -9,9 +9,3 @@ class Triage(BaseModel):
 class Ticket(BaseModel):
     id: int
     text: str
-
-ticket = Ticket(id=101, text="I need a refund")
-print(ticket)
-
-valid = Triage(category="billing", priority=4)
-print(valid)

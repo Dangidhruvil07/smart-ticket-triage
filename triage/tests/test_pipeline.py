@@ -1,5 +1,3 @@
-import asyncio
-
 import pytest
 
 from src.pipeline import triage_ticket

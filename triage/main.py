@@ -3,8 +3,6 @@ import  json
 import logging
 from src.pipeline import triage_ticket
 
-from src.schemas import Triage
-
 logging.basicConfig(filename="run.log", filemode="w", level=logging.INFO,
                     format="%(name)s %(levelname)s %(message)s")
 

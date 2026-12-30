@@ -1,5 +1,3 @@
-import asyncio
-import os
 
 async def ask_model(text:str) -> str:
 

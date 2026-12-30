@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "category": "billing",
+    "priority": 4,
+    "text": "I was charged twice for one order",
+    "checked": true
+  },
+  {
+    "id": 2,
+    "category": "shipping",
+    "priority": 3,
+    "text": "My parcel has not arrived",
+    "checked": true
+  },
+  {
+    "id": 3,
+    "category": "billing",
+    "priority": 4,
+    "text": "Can I get a refund for the blue mug?",
+    "checked": true
+  },
+  {
+    "id": 4,
+    "category": "other",
+    "priority": 3,
+    "text": "How do I change my password?",
+    "checked": false
+  },
+  {
+    "id": 5,
+    "category": "shipping",
+    "priority": 3,
+    "text": "The parcel arrived but the box was crushed",
+    "checked": true
+  }
+]
